@@ -1,0 +1,6 @@
+Name: Alice Pythonista
+Email: alice@example.com
+Experience:
+Senior Python Developer with 5 years of experience.
+Skills: Python, Django, SQL, AWS, Docker.
+Projects: Built a scalable web app using React and Django.

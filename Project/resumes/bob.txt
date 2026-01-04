@@ -1,0 +1,6 @@
+Name: Bob Manager
+Email: bob@example.com
+Experience:
+Project Manager with PMP certification.
+Skills: Management, Jira, Agile, Excel, PowerPoint.
+Projects: Led a team of 10 developers.

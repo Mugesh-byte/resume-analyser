@@ -1,0 +1,20 @@
+name,match_score,eligible,email,skills,reasoning,education,experience,raw_text,summary,internships,missing_skills,courses_completed
+Alice Pythonista,95,Yes,alice@example.com,"Python, Django, SQL, AWS, Docker","The candidate is an excellent fit, possessing all 'must-have' skills (Python, SQL, AWS) and both 'plus' skills (Docker, Django as a web framework). Their 5 years of experience as a Senior Python Developer aligns perfectly with the role requirements.",[],"[{'role': 'Senior Python Developer', 'company': None, 'duration': None, 'description': 'Senior Python Developer with 5 years of experience. Built a scalable web app using React and Django.'}]","Name: Alice Pythonista
+Email: alice@example.com
+Experience:
+Senior Python Developer with 5 years of experience.
+Skills: Python, Django, SQL, AWS, Docker.
+Projects: Built a scalable web app using React and Django.
+",,[],,[]
+John Doe,60,Yes,,"Python, Java, SQL","The candidate is a strong match for key technical skills such as Python and SQL, which are explicitly listed as 'must-have' requirements. However, a significant gap exists in experience with cloud services like AWS, which is also a 'must-have'. Additionally, 'plus' skills like Docker and web frameworks are not mentioned in the resume.",[],[],"John Doe PDF Resume
+
+Skills: Python, Java, SQL
+
+",,[],"AWS, Cloud services, Docker, Web frameworks",[]
+Bob Manager,0,No,bob@example.com,"Management, Jira, Agile, Excel, PowerPoint","The candidate's resume highlights experience as a Project Manager with skills in management, Jira, Agile, Excel, and PowerPoint. There is no mention of Python, SQL, AWS, Docker, or any web frameworks, which are core requirements for a Python Developer role. The candidate's background does not align with the technical nature of the job description.",[],"[{'role': 'Project Manager', 'company': None, 'duration': None, 'description': 'Led a team of 10 developers.'}]","Name: Bob Manager
+Email: bob@example.com
+Experience:
+Project Manager with PMP certification.
+Skills: Management, Jira, Agile, Excel, PowerPoint.
+Projects: Led a team of 10 developers.
+",,[],"Python, SQL, AWS, Docker, Web frameworks",['PMP certification']

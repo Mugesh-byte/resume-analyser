@@ -1,0 +1,4 @@
+We are looking for a Python Developer.
+Must have experience with Python, SQL, and Cloud services like AWS.
+Knowledge of Docker and web frameworks is a plus.
+MatchScore calculation will depend on these keywords.

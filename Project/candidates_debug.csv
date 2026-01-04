@@ -1,0 +1,3 @@
+name,email,skills,match_score,eligible
+"Alice Pythonista
+Email",alice@example.com,"Python, Django, AWS, React, Docker, SQL",40.56,Yes

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeAI - Smart Candidate Analysis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Load Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header class="navbar">
+            <div class="logo">
+                <i class="ph-fill ph-read-cv-logo"></i>
+                <span>ResumeAI</span>
+            </div>
+            <div class="header-actions">
+                <button class="btn btn-secondary">Documentation</button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="hero">
+                <h1>Find the Top <span class="gradient-text">Candidates</span></h1>
+                <p>Upload resumes and a job description. Our AI will rank the best fits for you.</p>
+            </div>
+
+            <form id="analyze-form" class="analysis-grid">
+                <!-- Job Description Section -->
+                <div class="card input-section">
+                    <div class="card-header">
+                        <i class="ph ph-briefcase"></i>
+                        <h2>Job Description</h2>
+                    </div>
+                    <textarea 
+                        name="job_description" 
+                        id="job_description" 
+                        placeholder="Paste the job requirements here..."
+                        required
+                    ></textarea>
+                </div>
+
+                <!-- File Upload Section -->
+                <div class="card upload-section">
+                    <div class="card-header">
+                        <i class="ph ph-files"></i>
+                        <h2>Upload Resumes</h2>
+                    </div>
+                    <div class="drop-zone" id="drop-zone">
+                        <div class="drop-message">
+                            <i class="ph ph-cloud-arrow-up"></i>
+                            <p>Drag & Drop files here</p>
+                            <span>or click to browse (PDF, DOCX, TXT)</span>
+                        </div>
+                        <input type="file" name="resumes" id="file-input" multiple accept=".pdf,.docx,.txt" required>
+                    </div>
+                    <div id="file-list" class="file-list"></div>
+                </div>
+            </form>
+            
+            <div class="action-bar">
+                <div class="settings">
+                    <label for="threshold">Match Threshold (%):</label>
+                    <input type="number" id="threshold" value="20" min="0" max="100">
+                </div>
+                <button type="submit" form="analyze-form" class="btn btn-primary btn-large">
+                    <i class="ph ph-magic-wand"></i> Analyze Candidates
+                </button>
+            </div>
+
+            <!-- Results Section -->
+            <div id="results-area" class="results-section hidden">
+                <div class="section-divider">
+                    <h3>Analysis Results</h3>
+                </div>
+                
+                <div id="loading" class="loading hidden">
+                     <div class="spinner"></div>
+                     <p>Processing resumes...</p>
+                </div>
+
+                <div class="results-table-container">
+                    <table class="results-table">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Candidate Name</th>
+                                <th>Match Score</th>
+                                <th>Email</th>
+                                <th>Eligibility</th>
+                            </tr>
+                        </thead>
+                        <tbody id="results-body">
+                            <!-- Rows injected by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
